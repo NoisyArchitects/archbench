@@ -1,3 +1,5 @@
+> **Deprecated:** `archbench` (v1 browser prototype) is deprecated and superseded by **[NoisyArchitects/arkl](https://github.com/NoisyArchitects/arkl)** — a local-first desktop rebuild with Tauri.
+
 # ArchBench (Architecture Workbench)
 
 ArchBench is a local-first, open-source Architecture IDE and system design workbench. It allows software engineers, architects, founders, and AI agents to design, visualize, simulate, audit, and document complex system architectures using interactive visual canvases and Markdown-based specifications.
